@@ -272,7 +272,7 @@ const MUSEO = {
         },
         {
           "campo": "Localidades chilenas",
-          "valor": "Copiapo, Carrizal, Tierra Amarilla y Remolinos (Atacama); Collahuasi (Tarapacá); mineral de mena en Chuquicamata (Antofagasta).",
+          "valor": "Copiapó, Carrizal, Tierra Amarilla y Remolinos (Atacama); Collahuasi (Tarapacá); mineral de mena en Chuquicamata (Antofagasta).",
           "fuente": "Handbook of Mineralogy (MSA), ficha Atacamite, Distribution",
           "estado": "verificado",
           "nota": "Grafía de los topónimos tal como la da la fuente.",
@@ -1463,7 +1463,358 @@ const MUSEO = {
         "El relato de esta especie está pendiente de redacción por el autor del libro. Esta ficha publica la ficha técnica y la versión directa, que no dependen de su voz."
       ],
       "pendientes": []
-    }
+    },
+{
+        "id": "domeykite",
+        "nombre": "DOMEYKITE",
+        "nombre_ima": "Domeykite",
+        "formula": "Cu3As",
+        "linea": "Localidad tipo Chile",
+        "acento": "#d9564a",
+        "encabezado": {
+          "estatus": "Grandfathered — anterior a la CNMNC, vigente",
+          "descripcion": "Descrita y nombrada en 1845 por Wilhelm Haidinger  ·  Grandfathered  ·  Primer arseniuro de cobre descrito en Chile",
+          "localidad": "Minas Algodones, cerca de Coquimbo, Chile"
+        },
+        "ficha": [
+          {
+            "campo": "Nombre IMA",
+            "valor": "Domeykite",
+            "fuente": "IMA Master List 2026-11, p. 58, col. Name",
+            "estado": "verificado",
+            "nota": "Nombre vigente de la especie.",
+            "basico": true
+          },
+          {
+            "campo": "Nombre en español",
+            "valor": "Domeykita",
+            "fuente": "Uso corriente en castellano",
+            "estado": "verificado",
+            "nota": "Misma especie que Domeykite (IMA). No es un nombre comercial ni varietal.",
+            "basico": true
+          },
+          {
+            "campo": "Fórmula química",
+            "valor": "Cu3As",
+            "fuente": "IMA Master List 2026-11, p. 58, col. Fórmula",
+            "estado": "verificado",
+            "nota": "Fórmula ideal aprobada por la CNMNC: 71,79 % de cobre y 28,21 % de arsénico en peso.",
+            "basico": true
+          },
+          {
+            "campo": "Estatus IMA",
+            "valor": "Grandfathered (G) — especie anterior a la CNMNC, válida",
+            "fuente": "IMA Master List 2026-11, p. 58, col. Status",
+            "estado": "verificado",
+            "nota": "«Grandfathered» significa que la especie ya estaba aceptada cuando se creó la comisión, y su validez se mantiene sin reevaluación.",
+            "basico": true
+          },
+          {
+            "campo": "Año de descripción original",
+            "valor": "1845",
+            "fuente": "IMA Master List 2026-11, p. 58, col. Year First Published",
+            "estado": "verificado",
+            "nota": "El mismo año que la fuente fija para el nombre: descripción y bautizo van en una sola publicación.",
+            "basico": true
+          },
+          {
+            "campo": "Año del nombre",
+            "valor": "1845",
+            "fuente": "Chester (1896), A Dictionary of the Names of Minerals, p. 79",
+            "estado": "verificado",
+            "nota": "Chester precisa la referencia completa: «W. Haidinger, 1845, Haid. Min., 563 (Domeykit)».",
+            "basico": false
+          },
+          {
+            "campo": "Autor del nombre",
+            "valor": "Wilhelm Karl von Haidinger (1795-1871)",
+            "fuente": "Chester (1896), p. 79",
+            "estado": "verificado",
+            "nota": "Geólogo y mineralogista austríaco. Chester agrega que bautizó la especie «after Prof. I. Domeyko, who had examined it»: el nombre homenajea a quien había estudiado la sustancia, no a un coleccionista.",
+            "basico": false
+          },
+          {
+            "campo": "Localidad tipo (amplia)",
+            "valor": "Chile",
+            "fuente": "IMA Master List 2026-11, p. 58, col. Country",
+            "estado": "verificado",
+            "nota": "El registro oficial de la IMA asigna Country = Chile.",
+            "basico": true
+          },
+          {
+            "campo": "Localidad tipo (exacta)",
+            "valor": "Minas Algodones, cerca de Coquimbo, Chile",
+            "fuente": "IMA Master List 2026-10, col. Locality · Handbook of Mineralogy, Distribution",
+            "estado": "verificado",
+            "nota": "El Handbook la escribe «the Algodones silver mine, near Coquimbo [TL]», donde TL marca localidad tipo; Webmineral publica «Algodones mines, Coquimbo, Chile». Es la misma mina de plata de Algodones.",
+            "basico": false
+          },
+          {
+            "campo": "Sistema cristalino",
+            "valor": "Cúbico (isométrico)",
+            "fuente": "Handbook of Mineralogy, Crystal Data · Webmineral, Crystal System",
+            "estado": "verificado",
+            "nota": "El Handbook abre con «Cubic»; Webmineral lo nombra «Isometric - Hextetrahedral», que es el mismo sistema con su clase de simetría.",
+            "basico": true
+          },
+          {
+            "campo": "Grupo puntual",
+            "valor": "43m (hexatetraédrico)",
+            "fuente": "Handbook of Mineralogy, Crystal Data",
+            "estado": "verificado",
+            "nota": "Coincide con el sistema cúbico y con el grupo espacial de la fila siguiente: los tres datos pertenecen a la misma familia de simetría.",
+            "basico": false
+          },
+          {
+            "campo": "Grupo espacial",
+            "valor": "I43d",
+            "fuente": "Handbook of Mineralogy, Cell Data · Webmineral, Space Group",
+            "estado": "verificado",
+            "nota": "Las dos fuentes coinciden, incluida la red centrada en el cuerpo (I).",
+            "basico": false
+          },
+          {
+            "campo": "Parámetros de celda",
+            "valor": "a = 9,619(1) Å · Z = 16",
+            "fuente": "Handbook of Mineralogy, Cell Data",
+            "estado": "verificado",
+            "nota": "DISCREPANCIA DECLARADA, no resuelta por criterio. Webmineral publica a = 9,611 Å y una densidad calculada de 7,95; con la celda del Handbook sale 7,92, que es la que él mismo publica. La diferencia es de 0,8 ‰ y no cambia ningún uso del dato.",
+            "basico": false
+          },
+          {
+            "campo": "Hábito",
+            "valor": "Reniforme y botrioidal; masivo.",
+            "fuente": "Handbook of Mineralogy, Crystal Data · Webmineral, Habit",
+            "estado": "verificado",
+            "nota": "«Reniforme» es de forma de riñón y «botrioidal» de racimo de uvas: agregados redondeados sin caras visibles. No se conocen cristales formados que se puedan medir, así que la descripción del hábito es la de la masa.",
+            "basico": true
+          },
+          {
+            "campo": "Maclado",
+            "valor": "No declarado por la fuente",
+            "fuente": "Handbook of Mineralogy · Webmineral",
+            "estado": "pendiente",
+            "nota": "Ninguna de las dos fuentes declara maclado en esta especie. No se deduce de la estructura.",
+            "basico": false
+          },
+          {
+            "campo": "Dureza (Mohs)",
+            "valor": "3 – 3,5",
+            "fuente": "Handbook of Mineralogy, Physical Properties",
+            "estado": "verificado",
+            "nota": "Entre calcita y moneda de cobre, según la escala de comparación que usa la propia fuente. Webmineral declara el mismo rango.",
+            "basico": true
+          },
+          {
+            "campo": "Densidad",
+            "valor": "7,2 – 7,9 g/cm³ (peso específico medido) · 7,92 (calculada)",
+            "fuente": "Handbook of Mineralogy, Physical Properties · análisis químico n.º 3",
+            "estado": "verificado",
+            "nota": "DISCREPANCIA DECLARADA. Webmineral da un rango más amplio, 7,2 – 8,1 con promedio 7,65, y una calculada de 7,95. Se conserva el rango del Handbook porque es el único que explica su propia densidad calculada; el 8,1 de Webmineral no se sostiene con ninguna de las dos celdas publicadas.",
+            "basico": true
+          },
+          {
+            "campo": "Exfoliación",
+            "valor": "Ninguna",
+            "fuente": "Webmineral, Physical Properties",
+            "estado": "verificado",
+            "nota": "El Handbook no declara exfoliación; Webmineral sí, y la declara ausente. Un dato negativo con fuente es un dato, no un hueco.",
+            "basico": false
+          },
+          {
+            "campo": "Fractura",
+            "valor": "Irregular",
+            "fuente": "Handbook of Mineralogy, Physical Properties",
+            "estado": "verificado",
+            "nota": "DISCREPANCIA DECLARADA. Webmineral la describe como «brittle», que en su vocabulario es una fractura frágil con desprendimiento de virutas séctiles. Se conserva «irregular» del Handbook y la otra queda declarada aquí.",
+            "basico": false
+          },
+          {
+            "campo": "Tenacidad",
+            "valor": "Frágil, con zonas séctiles",
+            "fuente": "Webmineral, Fracture · Handbook of Mineralogy",
+            "estado": "verificado",
+            "nota": "Webmineral escribe «Brittle - Sectile»: el material se quiebra, pero admite cortarse en virutas como la cera en una parte de su masa. Es un metal, y eso se nota al partirlo.",
+            "basico": false
+          },
+          {
+            "campo": "Color",
+            "valor": "Blanco de estaño a gris acero; se empaña a amarillo pálido, después pardo y finalmente a irisado",
+            "fuente": "Handbook of Mineralogy, Optical Properties",
+            "estado": "verificado",
+            "nota": "El empañado es progresivo y se debe a la oxidación de la superficie en contacto con el aire. La fuente describe la secuencia, no un color único: una pieza recién partida y una vieja no se parecen.",
+            "basico": false
+          },
+          {
+            "campo": "Raya",
+            "valor": "Gris negra",
+            "fuente": "Webmineral, Streak",
+            "estado": "verificado",
+            "nota": "El Handbook no declara raya. En un mineral opaco metálico la raya es uno de los pocos datos que se miden sin instrumento, y ésta es oscura, como corresponde al color de la masa molida.",
+            "basico": false
+          },
+          {
+            "campo": "Brillo",
+            "valor": "Metálico",
+            "fuente": "Handbook of Mineralogy, Optical Properties",
+            "estado": "verificado",
+            "nota": "El mismo valor en las dos fuentes. Es el brillo de un metal pulido, no el de una roca.",
+            "basico": true
+          },
+          {
+            "campo": "Transparencia",
+            "valor": "Opaco",
+            "fuente": "Handbook of Mineralogy, Optical Properties · Webmineral, Diaphaneity",
+            "estado": "verificado",
+            "nota": "Las dos fuentes coinciden. Es consecuencia de ser un metal: la luz no lo atraviesa.",
+            "basico": false
+          },
+          {
+            "campo": "Clase óptica",
+            "valor": "No aplica: mineral opaco",
+            "fuente": "Handbook of Mineralogy, Optical Properties",
+            "estado": "verificado",
+            "nota": "El Handbook rotula el bloque «Optical Properties» y lo abre justamente con «Opaque»: no hay orientación óptica que medir, y por eso no se declara un signo óptico.",
+            "basico": false
+          },
+          {
+            "campo": "Índices de refracción",
+            "valor": "No aplica: mineral opaco. Reflectancia en el rango visible: 41,1 % a 400 nm y 54,6 % a 700 nm",
+            "fuente": "Handbook of Mineralogy, Optical Properties",
+            "estado": "verificado",
+            "nota": "A un mineral opaco no se le miden índices de refracción sino reflectancia, y ésa es la medida que la fuente publica. La reflectividad no es un índice de refracción: son magnitudes distintas y no se convierten una en otra.",
+            "basico": false
+          },
+          {
+            "campo": "Pleocroísmo",
+            "valor": "No aplica: mineral opaco",
+            "fuente": "Handbook of Mineralogy, Optical Properties",
+            "estado": "verificado",
+            "nota": "El pleocroísmo es un cambio de color al girar el cristal con luz polarizada, y exige que la luz lo atraviese. En un opaco, el dato no existe: no es que falte, es que no corresponde.",
+            "basico": false
+          },
+          {
+            "campo": "Contexto geológico",
+            "valor": "Origen hidrotermal",
+            "fuente": "Handbook of Mineralogy, Occurrence · Webmineral, Environment",
+            "estado": "verificado",
+            "nota": "Se forma por circulación de fluidos calientes en fracturas, no por meteorización de superficie como los sulfatos de las fichas anteriores del museo.",
+            "basico": true
+          },
+          {
+            "campo": "Asociaciones",
+            "valor": "Cobre (habitualmente arsenical), plata, algodonita",
+            "fuente": "Handbook of Mineralogy, Association",
+            "estado": "verificado",
+            "nota": "La fuente advierte que el cobre que lo acompaña suele llevar arsénico: están en la misma familia y comparten el mismo tipo de yacimiento.",
+            "basico": false
+          },
+          {
+            "campo": "Polimorfos y series",
+            "valor": "Polimorfo de la domeykite-β. Forma una serie con la algodonita.",
+            "fuente": "Handbook of Mineralogy, Crystal Data y análisis, VHN · Dana (1944), v. I, 172.",
+            "estado": "verificado",
+            "nota": "El Handbook distingue la domeykite-α de la domeykite-β por la dureza VHN: ésta última se separa en la columna de microdureza, «(domeykite-beta)». La algodonita es el término con más arsénico de la misma serie.",
+            "basico": false
+          },
+          {
+            "campo": "Localidades chilenas",
+            "valor": "Minas Algodones, cerca de Coquimbo (localidad tipo); San Antonio y Chañarcillo, cerca de Copiapó, Atacama.",
+            "fuente": "Handbook of Mineralogy, Distribution",
+            "estado": "verificado",
+            "nota": "Se citan sólo las localidades chilenas que la fuente nombra: el resto de su lista corresponde a Bolivia, México, Estados Unidos, Canadá, Suecia, Francia, Alemania, Inglaterra e Irán, y no pertenece a esta ficha.",
+            "basico": false
+          },
+          {
+            "campo": "Material tipo",
+            "valor": "No declarada por la fuente",
+            "fuente": "Handbook of Mineralogy · Webmineral · Chester (1896)",
+            "estado": "pendiente",
+            "nota": "Ninguna de las fuentes consultadas indica institución ni número de catálogo para el material original. No se deduce ni se supone una colección.",
+            "basico": false
+          },
+          {
+            "campo": "Referencia de la descripción original",
+            "valor": "Haidinger, W. (1845). Handbuch der bestimmenden Mineralogie, 563.",
+            "fuente": "Chester (1896), p. 79 · IMA Master List 2026-11, p. 58 (Wien (1845), 559)",
+            "estado": "verificado",
+            "nota": "DISCREPANCIA DECLARADA en la página: Chester cita 563 y el Master List cita 559 para la misma publicación de Viena de 1845. Se conserva 563 porque es la referencia que identifica el pasaje donde se acuña el nombre. La obra y el año coinciden en las dos fuentes.",
+            "basico": false
+          },
+          {
+            "campo": "Referencia estructural",
+            "valor": "Iglesias, J. E. y Nowacki, W. (1977). Refinement of the crystal structure of alpha domeykite, a structure related to the A15 type. Zeitschrift für Kristallographie, 145, 334-345.",
+            "fuente": "Handbook of Mineralogy, References · Webmineral, Crystal Structure",
+            "estado": "verificado",
+            "nota": "Las dos fuentes citan el mismo trabajo. Refina la estructura de la domeykite-α y la emparenta con el tipo A15, la misma familia estructural de algunos superconductores.",
+            "basico": false
+          },
+          {
+            "campo": "Fluorescencia",
+            "valor": "No fluorescente",
+            "fuente": "Webmineral, Luminescence",
+            "estado": "verificado",
+            "nota": "Webmineral lo declara como valor negativo, y no es esperable fluorescencia en un mineral opaco metálico. Un dato negativo con fuente es un dato, no un hueco.",
+            "basico": false
+          },
+          {
+            "campo": "Solubilidad",
+            "valor": "No declarada por la fuente",
+            "fuente": "Handbook of Mineralogy · Webmineral",
+            "estado": "pendiente",
+            "nota": "Ninguna de las fuentes consultadas declara solubilidad en esta especie. No se deduce de su condición de arseniuro.",
+            "basico": false
+          }
+        ],
+        "directa": {
+          "intro": "El mismo proceso, sin metáfora. Redacción propia a partir de las fuentes citadas al final de esta sección.",
+          "bloques": [
+            {
+              "texto": "La domeykita no es un cristal de vitrina: es una masa de metal gris que se encuentra dentro de una veta, formada por agua caliente que corrió por fracturas de la roca y depositó cobre y arsénico al enfriarse.",
+              "respaldo": "Dato respaldado en: Handbook of Mineralogy, Occurrence"
+            },
+            {
+              "texto": "Está junto a cobre y a plata porque son el mismo yacimiento. Las minas donde aparece, Algodones y Chañarcillo, son minas de plata antes que de cualquier otra cosa.",
+              "respaldo": "Dato respaldado en: Handbook of Mineralogy, Association y Distribution"
+            },
+            {
+              "texto": "El metal es frágil pero no del todo: se quiebra de golpe y, en parte de su masa, se deja cortar en virutas. Esa doble condición es lo que la distingue de la algodonita parecida, y lo que obligó a separar una domeykite alfa de una domeykite beta midiendo microdureza.",
+              "respaldo": "Dato respaldado en: Webmineral, Fracture · Handbook of Mineralogy, análisis y VHN"
+            },
+            {
+              "texto": "Recién partida es blanca como el estaño. Con los años se empaña a amarillo, después a pardo y termina con colores irisados: la superficie se está oxidando frente al aire.",
+              "respaldo": "Dato respaldado en: Handbook of Mineralogy, Optical Properties"
+            },
+            {
+              "texto": "Su densidad es la de un metal pesado: un fragmento del tamaño de una nuez pesa más de cien gramos.",
+              "respaldo": "Dato respaldado en: Handbook of Mineralogy, Physical Properties (7,2 – 7,9 g/cm³)"
+            }
+          ],
+          "cita": {
+            "en": "Reniform, botryoidal; massive.",
+            "es": "Reniforme, botrioidal; masivo.",
+            "fuente": "Handbook of Mineralogy, Domeykite, Crystal Data"
+          },
+          "fuentes": [
+            "IMA-CNMNC (2026). The New IMA List of Minerals, actualización 2026-11. Commission on New Minerals, Nomenclature and Classification, p. 58.",
+            "Mineralogical Society of America. Handbook of Mineralogy: Domeykite. Mineral Data Publishing, 2001-2005.",
+            "Chester, A. H. (1896). A Dictionary of the Names of Minerals, p. 79. John Wiley & Sons, Nueva York.",
+            "Webmineral. Domeykite Mineral Data. David Barthelmy."
+          ]
+        },
+        "transparencia": [
+          "Fuentes primarias de esta ficha: el IMA Master List (2026-11), versión oficial de la CNMNC, el Handbook of Mineralogy de la Mineralogical Society of America, el diccionario de nombres de minerales de Chester (1896) y la ficha de Webmineral. Todas fueron consultadas directamente para este documento.",
+          "La columna Fuente cita el documento y la sección de donde sale cada valor; la columna Estado dice si ese valor resiste la cita que aparece al lado. «Verificado» no es una fuente.",
+          "Esta ficha tiene dos campos pendientes: maclado y material tipo. Ninguna de las fuentes consultadas los declara y no se deducen de la estructura. Un pendiente declarado no es un dato que falte buscar: es un dato que la fuente no publica.",
+          "Tres campos presentan discrepancias entre fuentes y se publican como discrepancia, no resueltas por criterio: la densidad (7,2-7,9 del Handbook frente a 7,2-8,1 de Webmineral, que además no se sostiene con su propia celda), la fractura (irregular frente a frágil séctil) y la página de la publicación original (563 frente a 559). En cada caso se explica por qué se conserva un valor y se deja el otro a la vista del lector.",
+          "La clase óptica, los índices de refracción y el pleocroísmo no figuran como datos ausentes: la fuente declara el mineral opaco, y a un opaco no se le miden esas tres cosas. No aplican, que es distinto de faltar."
+        ],
+        "pendientes": [
+          "Maclado",
+          "Material tipo",
+          "Solubilidad"
+        ]
+      }
   ]
 };
 
